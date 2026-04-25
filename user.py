@@ -4,7 +4,7 @@ def user_input():
     print("2. Paper")
     print("3. Scissors")
 
-    opt = ['ROCK','PAPER','SCISSORS']
+    opt = ['ROCK','PAPER','SCISSORS','1','2','3']
     while True:
         user = input("Enter your choice: ").strip().upper()
         if user in opt:
